@@ -12,7 +12,7 @@ import pandas as pd
 # 1. BACKEND API URL
 # ---------------------------------------------------------
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = "https://car-rental-management-5sgi.onrender.com"
 
 
 # ---------------------------------------------------------
